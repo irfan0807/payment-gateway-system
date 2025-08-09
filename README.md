@@ -266,5 +266,6 @@ Use tools like Postman or curl to test the API endpoints. Ensure you include the
 
 Example:
 \`\`\`bash
-Authorization: Bearer your_jwt_token_here#   p a y m e n t - g a t e w a y - s y s t e m  
+Authorization: Bearer your_jwt_token_here#   p a y m e n t - g a t e w a y - s y s t e m 
+ 
  
